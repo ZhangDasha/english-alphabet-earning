@@ -1,0 +1,7 @@
+{
+  "name": "@english-learning/web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "build": "node build.js", "start": "node server.js", "test": "node --test test/*.test.js" }
+}

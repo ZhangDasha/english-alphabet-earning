@@ -1,0 +1,6 @@
+node_modules/
+apps/web/dist/
+packages/content/dist/
+*.local.json
+*.tmp
+.test-db-*/

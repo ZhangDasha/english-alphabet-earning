@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: learning
+      POSTGRES_USER: learning
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD for the local database}
+    ports:
+      - '127.0.0.1:5432:5432'
+    volumes:
+      - learning-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U learning -d learning']
+      interval: 2s
+      timeout: 2s
+      retries: 15
+volumes:
+  learning-data:

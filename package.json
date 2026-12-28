@@ -1,0 +1,14 @@
+{
+  "name": "english-alphabet-earning",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["apps/api", "apps/web", "packages/content", "packages/contracts"],
+  "scripts": {
+    "build": "npm run build --workspace=@english-learning/content && npm run build --workspace=@english-learning/api && npm run build --workspace=@english-learning/web",
+    "test": "npm run test --workspace=@english-learning/content && npm run test --workspace=@english-learning/contracts && npm run test --workspace=@english-learning/api && npm run test --workspace=@english-learning/web",
+    "db:migrate": "npm run db:migrate --workspace=@english-learning/api",
+    "start:api": "npm run start --workspace=@english-learning/api",
+    "start:web": "npm run start --workspace=@english-learning/web"
+  },
+  "engines": { "node": ">=20" }
+}
